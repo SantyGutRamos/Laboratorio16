@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Laboratorio 16 - JavaScript: Eventos y JSON</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Laboratorio 16 - JavaScript: Eventos y JSON</h1>
+    <section id="e03">
+        <h3>3. Cambiar Contenido Dinámicamente</h3>
+        <p id="texto-e3">Texto original</p>
+        <button id="btnCambiar-e3">Cambiar</button>
+    </section>
+    <section id="e04">
+        <h3>4. Alternar Contenido</h3>
+        <p id="texto-e4">Texto original</p>
+        <button id="btnAlternar-e4">Alternar Texto</button>
+    </section>
+    <section id="e05">
+        <h3>5. Manipular Clases CSS (Modo Oscuro)</h3>
+        <button id="btnModoOscuro">Activar/Desactivar Modo Oscuro</button>
+    </section>
+
+    <section id="e06">
+        <h3>6. Contador Interactivo</h3>
+        <button id="btnRestar">−</button>
+        <span id="contador-valor">0</span>
+        <button id="btnSumar">+</button>
+        <p id="contador-mensaje" style="color: red;"></p>
+    </section>
+    <section id="e07">
+        <h3>7. Agregar y Eliminar Elementos de una Lista</h3>
+        <input type="text" id="nuevoItem" placeholder="Escribe un elemento">
+        <button id="btnAddItem">Añadir a la Lista</button>
+        <button id="btnBorrarUltimo">Borrar Último</button>
+        <ul id="listaElementos"></ul>
+    </section>
+
+    <section id="e08">
+        <h3>8. Validar Formulario con DOM</h3>
+        <form id="formValidacion">
+            <div>
+                <label for="nombre-e8">Nombre:</label>
+                <input type="text" id="nombre-e8" name="nombre">
+                <div id="error-nombre"></div>
+            </div>
+            <br>
+            <div>
+                <label for="correo-e8">Correo:</label>
+                <input type="email" id="correo-e8" name="correo">
+                <div id="error-correo"></div>
+            </div>
+            <br>
+            <button type="submit">Validar</button>
+        </form>
+    </section>
+    
+    <section id="e09">
+        <h3>9. Galería con Miniaturas</h3>
+        <img id="imagen-principal" src="imagenescollab/imagenk1.jpg" alt="Imagen Principal">
+        <div id="galeria-miniaturas">
+            <img class="miniatura" src="imagenescollab/imagenk2.jpg" data-full-src="imagenescollab/imagenk2.jpg" alt="Miniatura 1">
+            <img class="miniatura" src="imagenescollab/imagenk3.jpg" data-full-src="imagenescollab/imagenk3.jpg" alt="Miniatura 2">
+            <img class="miniatura" src="imagenescollab/Imagenk4.jpg" data-full-src="imagenescollab/Imagenk4.jpg" alt="Miniatura 3">
+        </div>
+    </section>
+    
+    <section id="e10">
+        <h3>10. Tabla Dinámica desde JavaScript</h3>
+        <button id="btnGenerarTabla">Generar Tabla Productos</button>
+        <div id="contenedorTabla"></div>
+    </section>
+    
+    <section id="e11">
+        <h3>11. Delegación de Eventos (Eliminar Lista)</h3>
+        <p>Haz clic en cualquier item para eliminarlo.</p>
+        <ul id="listaDelegada">
+            <li>Item 1 (Delegado)</li>
+            <li>Item 2 (Delegado)</li>
+            <li>Item 3 (Delegado)</li>
+        </ul>
+    </section>
+    
+    <section id="e12">
+        <h3>12. Animación con DOM y CSS</h3>
+        <div id="cuadrado"></div>
+        <br>
+        <button id="btnMover">Mover Cuadrado</button>
+        <button id="btnReiniciar">Reiniciar Posición</button>
+    </section>
+
+    <section id="e13">
+        <h3>13. Construir una pequeña interfaz CRUD</h3>
+        <form id="formCRUD">
+            <input type="text" id="nombreCRUD" placeholder="Nombre" required>
+            <input type="number" id="edadCRUD" placeholder="Edad" required>
+            <button type="submit" id="btnGuardarCRUD">Añadir Usuario</button>
+        </form>
+        <br>
+        <table id="tablaUsuarios">
+            <thead>
+                <tr><th>Nombre</th><th>Edad</th><th>Acciones</th></tr>
+            </thead>
+            <tbody id="cuerpoTablaCRUD">
+                </tbody>
+        </table>
+    </section>
+
+    <section id="e14">
+        <h3>14. Objeto a JSON con `JSON.stringify()`</h3>
+        <p>Revisa la Consola del navegador para ver el resultado.</p>
+    </section>
+
+    <section id="e15">
+        <h3>15. Cadena JSON a Objeto con `JSON.parse()`</h3>
+        <p id="mostrarValorJSON"></p>
+    </section>
+
+    <section id="e16">
+        <h3>16. Array de Objetos, Conversión y Lista Dinámica</h3>
+        <button id="btnGenerarListaJSON">Generar Lista de Productos</button>
+        <ul id="listaProductosJSON"></ul>
+    </section>
+
+    <section id="e17-e22">
+        <h3>17 & 22. Simulador de Perfil (Guardar y Cargar)</h3>
+        <div id="perfilMostrar">
+            <p>El Ejercicio 22 cargará el perfil aquí al inicio.</p>
+        </div>
+        <form id="formPerfil">
+            <input type="text" id="perfilNombre" placeholder="Nombre" required>
+            <input type="number" id="perfilEdad" placeholder="Edad" required>
+            <input type="text" id="perfilPais" placeholder="País" required>
+            <button type="submit">Guardar Perfil (E. 17)</button>
+        </form>
+        <button id="btnLimpiarStorage" style="margin-top: 10px;">Limpiar Perfil Guardado</button>
+    </section>
+    
+    <section id="e18">
+        <h3>18. Parsea JSON y genera Tabla de Libros</h3>
+        <button id="btnGenerarTablaLibros">Generar Tabla de Libros</button>
+        <div id="contenedorTablaLibros"></div>
+    </section>
+
+    <section id="e19">
+        <h3>19. Modificar Objeto y Convertir a JSON</h3>
+        <p>Revisa la Consola del navegador para ver el JSON actualizado.</p>
+        <button id="btnModificarJSON">Ejecutar Modificación</button>
+    </section>
+
+    <section id="e20">
+        <h3>20. Captura de Nombre a JSON</h3>
+        <input type="text" id="inputNombreJSON" placeholder="Escribe tu nombre">
+        <button id="btnCapturarNombre">Capturar a JSON (Consola)</button>
+    </section>
+    
+    <section id="e21">
+        <h3>21. Lista Dinámica de Tareas con Estado</h3>
+        <ul id="listaTareasEstado"></ul>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
